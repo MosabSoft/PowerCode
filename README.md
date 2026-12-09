@@ -8,6 +8,11 @@
     <img src="https://img.shields.io/badge/languages-10%20UI%20Languages-38bdf8?style=flat-square" alt="10 UI Languages" />
     <img src="https://img.shields.io/badge/AST-Local%200%20Tokens-818cf8?style=flat-square" alt="Local AST" />
   </p>
+  <p>
+    <strong>English</strong> ·
+    <a href="docs/README.ar.md">العربية</a> ·
+    <a href="docs/README.es.md">Español</a>
+  </p>
 </div>
 
 PowerCode (`dev-powerpack`) is an all-in-one local-first engineering plugin for Google Antigravity combining AST codebase visualization, focused context bundling, deterministic SVG architecture diagrams, minimalist code review, and always-on coding guardrails across **10 UI languages**.
@@ -26,6 +31,27 @@ PowerCode (`dev-powerpack`) is an all-in-one local-first engineering plugin for 
 | **Minimalist Guardrail (`AGENTS.md`)** | Always-On Rule | Never (always active) | Enforces minimal, safe, stdlib-first code on every agent edit automatically. |
 
 > **Safe Chat Control:** Actions in the UI never auto-submit prompts to Chat without your consent. Clicking review/diagram actions opens an editable **Draft Review Modal** where you can **Copy**, **Attach Context Quietly**, or **Send to Chat**.
+
+---
+
+## Screenshots
+
+| Interactive Guide & Glass Themes | Local AST Architecture Map |
+|---|---|
+| ![Guide](assets/screenshots/guide.jpg) | ![Map](assets/screenshots/map.jpg) |
+
+| Context & Prompt Packer | Archify Diagrams & Audit Report |
+|---|---|
+| ![Context](assets/screenshots/context.jpg) | ![Audit](assets/screenshots/audit.png) |
+
+<details>
+<summary>More screenshots (Archify Diagrams &amp; Arabic RTL Support)</summary>
+
+| Archify Diagrams | Arabic RTL Guide | Arabic RTL Audit &amp; Report |
+|---|---|---|
+| ![Diagrams](assets/screenshots/diagrams.jpg) | ![Arabic Guide](assets/screenshots/guide-ar.png) | ![Arabic Audit](assets/screenshots/audit-ar.png) |
+
+</details>
 
 ---
 
@@ -63,24 +89,6 @@ Then reload Google Antigravity to load the `graphify` and `graphify_ui` MCP serv
 
 ## Supported UI Languages
 Arabic (`العربية` RTL), English, Spanish, French, German, Portuguese, Russian, Chinese, Japanese, and Korean.
-
----
-
-## العربية (نظرة سريعة)
-
-**PowerCode** إضافة هندسية متكاملة لـ Google Antigravity تمنحك 6 أدوات في مكان واحد:
-1. **خريطة البنية (`graphify-map`)**: فهرسة محلية لملفات المشروع بـ Tree-sitter AST بصفر توكن.
-2. **مُجمّع السياق (`Context Packer`)**: حزم ملفات مركزة + علاقات العقد + عداد توكنز حي جاهزة للنسخ أو الشات.
-3. **المخططات التفاعلية (`archify-diagrams`)**: توليد ومعاينة مخططات SVG قابلة للتكبير والبحث والتصدير.
-4. **الفحص والتقرير (`ponytail-review`)**: فحص التعقيد والكود الميت مع حماية التحقق والأمان، وعرض `GRAPH_REPORT.md` للنسخ الفوري.
-5. **ضغط التوثيق (`caveman-compress`)**: تقليص ملفات `.md` والـ RAG بنسبة 40–58% (للمستندات فقط).
-6. **الحارس التلقائي (`AGENTS.md`)**: قاعدة دائمة تعمل بالخلفية لمنع التعقيد الزائد أثناء كتابة الكود.
-
-### التثبيت على ويندوز
-```powershell
-.\install.ps1
-```
-ثم أعد تشغيل أو تحديث نافذة Antigravity.
 
 ---
 
