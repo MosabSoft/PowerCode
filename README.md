@@ -88,7 +88,7 @@ Then reload Google Antigravity to load the `graphify` and `graphify_ui` MCP serv
 ---
 
 ## Supported UI Languages
-Arabic (`العربية` RTL), English, Spanish, French, German, Portuguese, Russian, Chinese, Japanese, and Korean.
+Arabic (RTL), English, Spanish, French, German, Portuguese, Russian, Chinese, Japanese, and Korean.
 
 ---
 
