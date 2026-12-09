@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "graphify": {
+      "command": "<PLUGIN_ROOT>/.venv/Scripts/python.exe",
+      "args": [
+        "-m",
+        "graphify.serve",
+        "graphify-out/graph.json"
+      ]
+    },
+    "graphify_ui": {
+      "command": "<PLUGIN_ROOT>/.venv/Scripts/python.exe",
+      "args": [
+        "<PLUGIN_ROOT>/bin/graphify_ui_server.py",
+        "--data-dir=${PLUGIN_DATA}"
+      ]
+    }
+  }
+}

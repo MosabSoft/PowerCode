@@ -1,0 +1,10 @@
+.venv/
+.data/
+__pycache__/
+*.pyc
+*.pyo
+graphify-out/
+archify-out/
+mcp_config.json
+.DS_Store
+Thumbs.db

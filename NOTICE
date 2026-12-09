@@ -1,0 +1,29 @@
+PowerCode (dev-powerpack)
+Copyright 2026 Mosab Alhobaishi
+
+This product includes original UI, MCP App server glue, skills, and rules,
+and integrates or draws inspiration from the following open-source projects:
+
+1. Graphify (https://github.com/graphify-labs/graphify)
+   - License: Apache License 2.0 (installed at setup time as a dependency via pip,
+     not redistributed in source inside this repository).
+
+2. Archify (https://github.com/tt-a1i/archify)
+   - License: Apache License 2.0 (with portions under MIT).
+   - Inspiration for separating LLM semantic analysis (JSON IR) from deterministic
+     SVG/HTML rendering implemented cleanly in bin/archify_render.mjs.
+
+3. Caveman Compression (https://github.com/wilpel/caveman-compression and
+   https://github.com/JuliusBrussee/caveman)
+   - License: MIT / Apache License 2.0.
+   - Inspiration for the documentation & RAG token-compression rules in
+     skills/caveman-compress/SKILL.md.
+
+4. Bundled Front-End Libraries inside ui/graph_viewer.html
+   - @modelcontextprotocol/ext-apps (MIT License)
+   - Zod (MIT License)
+
+Trademark Disclaimer:
+PowerCode is an independent community plugin built for Google Antigravity.
+Google and Antigravity are trademarks of Google LLC; this project is not
+officially affiliated with or endorsed by Google.

@@ -1,0 +1,15 @@
+{
+  "name": "dev-powerpack",
+  "displayName": "PowerCode",
+  "version": "1.0.0",
+  "description": "All-in-one visual engineering toolkit for Google Antigravity: AST architecture explorer (Graphify), Context & Prompt Packer, interactive Archify diagrams, and Ponytail audit & report with prompt review before sending.",
+  "author": "Mosab Alhobaishi",
+  "license": "Apache-2.0",
+  "repository": "https://github.com/MosabSoft/powercode",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Open the PowerCode visual panel for this project",
+    "Generate an interactive Archify architecture diagram for this codebase",
+    "Review my recent changes with ponytail-review for over-engineering"
+  ]
+}
