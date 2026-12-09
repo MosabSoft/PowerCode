@@ -1,4 +1,14 @@
-# PowerCode — Visual Engineering Toolkit for Google Antigravity
+<div align="center">
+  <img src="assets/logo.svg" width="84" height="84" alt="PowerCode Logo" />
+  <h1>PowerCode</h1>
+  <p><strong>Visual Engineering Toolkit for Google Antigravity</strong></p>
+  <p>
+    <a href="https://github.com/MosabSoft/powercode/releases"><img src="https://img.shields.io/badge/version-v1.0.0-6366f1?style=flat-square" alt="Version v1.0.0" /></a>
+    <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache--2.0-34d399?style=flat-square" alt="Apache 2.0 License" /></a>
+    <img src="https://img.shields.io/badge/languages-10%20UI%20Languages-38bdf8?style=flat-square" alt="10 UI Languages" />
+    <img src="https://img.shields.io/badge/AST-Local%200%20Tokens-818cf8?style=flat-square" alt="Local AST" />
+  </p>
+</div>
 
 PowerCode (`dev-powerpack`) is an all-in-one local-first engineering plugin for Google Antigravity combining AST codebase visualization, focused context bundling, deterministic SVG architecture diagrams, minimalist code review, and always-on coding guardrails across **10 UI languages**.
 
